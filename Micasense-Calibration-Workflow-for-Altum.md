@@ -9,4 +9,5 @@ Original script from https://github.com/mdanilevicz/multispectral_img.
 Workflow from https://github.com/micasense/imageprocessing.
 
 This is a command line command to run the script under Windows. \tif is originals \cal is calibration panel image \tif_ex is where to export.
+
 python altum_v3.py -i path\tif -p path\cal -o cpath\tif_ex -t T --dls T
